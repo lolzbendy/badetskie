@@ -1,0 +1,122 @@
+/* GENERAL STYLES */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #faf3ff; /* Default background for the rest of the site */
+    color: #4b2c6d;
+}
+
+/* NAVBAR (Shared by both pages - kept here for structure) */
+nav {
+    background: #bb7bff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* FLOATING EMOJIS (From login.html) */
+.float {
+    position: absolute;
+    font-size: 2.2rem;
+    opacity: 0.6;
+    animation: floatUp 6s infinite ease-in-out;
+    pointer-events: none; /* Prevents interference with clicks */
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 0.6; }
+    50% { transform: translateY(-25px); opacity: 1; }
+    100% { transform: translateY(0); opacity: 0.6; }
+}
+
+/* LOGIN CARD (From login.html) */
+.login-box {
+    width: 90%;
+    max-width: 380px;
+    background: white;
+    padding: 30px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(90, 40, 150, 0.25);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.login-box h2 {
+    font-weight: 600;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #6b32a8;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 12px;
+    border-radius: 15px;
+    border: 2px solid #d7b4ff;
+    margin-top: 15px;
+    outline: none;
+    font-size: 1rem;
+    transition: 0.2s;
+    box-sizing: border-box; /* Important for width calculation */
+}
+
+.login-box input:focus {
+    border-color: #b177ff;
+    box-shadow: 0 0 10px rgba(170, 100, 255, 0.4);
+}
+
+.login-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #c27bff;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    font-size: 1.1rem;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none; /* For the link-based button */
+}
+
+.login-btn:hover {
+    background: #a462ff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(160, 80, 250, 0.4);
+}
+
+.signup {
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.signup a {
+    color: #7f34dd;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup a:hover {
+    text-decoration: underline;
+}
